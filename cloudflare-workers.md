@@ -1,1 +1,0 @@
-Utility module to help simplify Cloudflare Workers and Pages Functions development.
