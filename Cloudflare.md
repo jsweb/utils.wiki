@@ -100,3 +100,18 @@ const endpoint: WorkerFunction<Env> = async function({ req, env, url }) {
 
 export default endpoint
 ```
+
+### Limitations
+
+For now, `SimpleRouter` is not able to handle dynamic routes with variables in the URL path.
+
+```ts
+import { SimpleRouter } from '@jsweb/utils/cloudflare/workers'
+import LoremIpsum from './lorem/ipsum'
+
+const api = new SimpleRouter('/api/')
+
+api.set('lorem/ipsum/:id', LoremIpsum) // This will not work!
+```
+
+As an alternative, you can use URL query params to send in your request to a simple route (`/api/lorem/ipsum?id=X`) and get the value from the URL object within your function.
