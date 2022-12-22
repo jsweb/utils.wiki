@@ -35,7 +35,8 @@ api.set('amet/consectur', {
 
 export default api.handler()
 
-// Any request to other URL paths will fall back to the Cloudflare ASSETS server, to serve your static files, for example.
+// Any request to other URL paths will fall back to the Cloudflare ASSETS server,
+// to serve your static files, for example.
 ```
 
 It is also possible to create more instances with different base paths. The `.handler()` method can receive other `SimpleRouter` instances as arguments to build a router's stack, handling all of them.
@@ -65,9 +66,9 @@ Cloudflare Pages Functions server has some issues around HTTP status responses w
 But `SimpleRouter` is intelligent enough to handle proper HTTP responses for common request cases:
 
 * `404 Not Found`: If any request is sent to a non-existent URL path under the router base path, for ANY HTTP METHOD
-* `405 Method Not Allowed`: ONLY IF a request is sent to a VALID URL path under the router base path, but it DOES NOT ACCEPT THE HTTP METHOD coming in the request
+* `405 Method Not Allowed`: ONLY IF a request is sent to a VALID URL path under the router base path, but the endpoint DOES NOT ACCEPT THE INCOMING HTTP METHOD
 
-If the request is ok, so it hits your function and inside it, you can handle proper responses according to your logic.
+If the request is ok, so it hits your function, and you can handle proper responses according to your logic.
 
 Ex.:
 ```ts
