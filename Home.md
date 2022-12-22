@@ -1,1 +1,3 @@
-Welcome to the utils wiki!
+@jsweb/utils
+
+JS lib with useful stuff for web development.
