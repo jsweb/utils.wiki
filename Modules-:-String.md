@@ -13,7 +13,24 @@ import { slugify } from '@jsweb/utils/modules/string'
 
 const test = 'Hello World'
 
-slugify(test) // 'Hello-World'
-slugify(test, { lower: true }) // 'hello-world'
-slugify(test, { upper: true }) // 'HELLO-WORLD'
+slugify(test) // Hello-World
+slugify(test, { lower: true }) // hello-world
+slugify(test, { upper: true }) // HELLO-WORLD
+```
+
+# template
+
+Renders a tagged template string with the given data and returns the result string.
+
+Useful to render templates with dynamic data.
+
+```js
+import { template } from '@jsweb/utils/modules/string'
+
+template('Hello ${name}!', { name: 'World' }) // Hello World!
+
+template('Lorem ${ipsum} dolor ${sit} amet', {
+  ipsum: 'foo',
+  sit: 'bar',
+}) // Lorem foo dolor bar amet
 ```
