@@ -1,4 +1,4 @@
-Functional module with useful methods to deal with strings.
+Useful methods to deal with strings.
 
 # slugify
 
