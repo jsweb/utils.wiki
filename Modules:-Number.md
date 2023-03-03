@@ -30,3 +30,13 @@ const br = currencyFormat(number, 'pt-BR', 'BRL') // R$ 1.234.567,89
 const en = currencyFormat(number, 'en-US', 'USD') // $1,234,567.89
 const fr = currencyFormat(number, 'fr-FR', 'EUR') // 1 234 567,89 €
 ```
+
+# isBetween
+
+Checks if a given number is between two other numbers (inclusive).
+
+```js
+import { isBetween } from '@jsweb/utils/modules/number'
+
+const check = isBetween(256, 128, 512) // true
+```
