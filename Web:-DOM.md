@@ -43,7 +43,7 @@ const link = create('a', {
 // returns the created element
 ```
 
-Note: Only valid HTML element properties. Don't try to add event listening here.
+Note: Only valid HTML element properties. Don't try to add inner content or event listening here.
 
 # append
 
