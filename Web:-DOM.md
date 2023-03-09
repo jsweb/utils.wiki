@@ -8,7 +8,7 @@ Just some short aliases for:
 * **head**: `document.head`
 * **body**: `document.body`
 
-# $(selector: string): Element | undefined
+# $
 
 Shorthand for `document.querySelector`.
 
@@ -18,7 +18,7 @@ import { $ } from '@jsweb/utils/web/dom'
 const container = $('div.container') // returns the div.container DOM element or undefined if not found
 ```
 
-# $$(selector: string): Element[]
+# $$
 
 Shorthand for `document.querySelectorAll`.
 
@@ -28,7 +28,7 @@ import { $$ } from '@jsweb/utils/web/dom'
 const items = $$('li.item') // returns an array of the li.item elements or an empty array if none
 ```
 
-# create(tag: string, props: any = {}): Element
+# create
 
 Shorthand for `document.createElement`, but with a shorthand useful way to add properties to the element.
 
@@ -45,7 +45,7 @@ const link = create('a', {
 
 Note: Only valid HTML element properties. Don't try to add event listening here.
 
-# append(selector: string, child: Node): void
+# append
 
 Shorthand for `Element.appendChild`.
 
