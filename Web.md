@@ -1,1 +1,1 @@
-Useful stuff for web pages on the browser.
+@jsweb/utils/web contain functional JS modules and Web Components useful for web pages functionalities on the browser environment.
