@@ -48,15 +48,50 @@ interface DisqusConfig {
 It is a simple literal object (key:value) expecting:
 
 * **site**: the site name on your Disqus dashboard setup.
-* **url**: the webpage URL. It is not picked automatically inside the method due to SEO reasons, so you need to fill it out here.
+* **url**: the webpage URL. It is not picked automatically inside the method due to SEO reasons, so you need to fill it out here. Be aware of possible URL query strings, different values would register the same page multiple times as different pages.
 * **identifier**: a unique identifier for the page where the widget is rendering and receiving comments.
 * **title**: optional title for the webpage.
 * **shortname**: optional shortname for the page.
-* **category_id**: optional category id for the topic of your comments.
+* **category_id**: optional category id for the topic of your comments. Categories must be configured on your Disqus dashboard.
 
-```js
-import { comments } from '@jsweb/utils/web/disqus'
+# Example
 
-const 
-`
-``
+```ts
+import { $ } from '@jsweb/utils/web/dom'
+import { comments, CommentsConfig, DisqusConfig } from '@jsweb/utils/web/disqus'
+
+const title = $('title')
+const disqus: DisqusConfig = {
+  url: location.href,
+  identifier: location.pathname,
+  site: location.host,
+  title: title.textContent,
+}
+const setup: CommentsConfig = {
+  disqus,
+  onEnter: true,
+  selector: '#usersComments',
+} 
+const usersComments = comments(setup) // returns { thread, reload }
+
+// Later on your code...
+document.addEventListener('theme:change', () => usersComments.reload())
+```
+
+# The Comments object and its bonus features
+
+```ts
+interface Comments {
+  thread: HTMLElement
+  reload: () => void
+}
+```
+
+The `comments` function returns a literal object with:
+
+* thread: a reference to the HTML element dynamically created to host the Disqus comments.
+* reload: a useful method to trigger a Disqus reload when necessary, for example, to match the page light/dark theme.
+
+When the Disqus widget loads, it can automatically match its styles to the page theme (dark/light). But if you have a theme switcher on your page and the user changes the theme after Disqus loading, it will differ from the page.
+
+So, the `reload` method can be called to force the Disqus widget to match the page theme again.
