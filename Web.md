@@ -1,1 +1,1 @@
-@jsweb/utils/web contain functional JS modules and Web Components useful for web pages functionalities on the browser environment.
+`@jsweb/utils/web` contain functional JS modules and Web Components useful for web page functionalities on the browser environment.
