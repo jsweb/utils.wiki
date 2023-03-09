@@ -30,7 +30,7 @@ const items = $$('li.item') // returns an array of the li.item elements or an em
 
 # create
 
-Shorthand for `document.createElement`, but with a shorthand useful way to add properties to the element.
+Shorthand for `document.createElement`, but with a useful way to add properties to the element.
 
 ```js
 import { create } from '@jsweb/utils/web/dom'
