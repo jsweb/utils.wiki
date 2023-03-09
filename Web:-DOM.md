@@ -64,7 +64,7 @@ append('ul', li)
 Shorthand for `Element.addEventListener`.
 
 ```js
-import { $$, listen } from '@jsweb/utils/web/dom'
+import { listen } from '@jsweb/utils/web/dom'
 
 listen('#click-here', 'click', (event) => { ... })
 ```
