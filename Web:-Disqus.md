@@ -89,8 +89,8 @@ interface Comments {
 
 The `comments` function returns a literal object with:
 
-* thread: a reference to the HTML element dynamically created to host the Disqus comments.
-* reload: a useful method to trigger a Disqus reload when necessary, for example, to match the page light/dark theme.
+* **thread**: a reference to the HTML element dynamically created to host the Disqus comments.
+* **reload**: a useful method to trigger a Disqus reload when necessary, for example, to match the page light/dark theme.
 
 When the Disqus widget loads, it can automatically match its styles to the page theme (dark/light). But if you have a theme switcher on your page and the user changes the theme after Disqus loading, it will differ from the page.
 
