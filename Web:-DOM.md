@@ -59,7 +59,7 @@ li.textContent = 'New Item'
 append('ul', li)
 ```
 
-# listen(selector: string, type: string, handler: Function, options?)
+# listen
 
 Shorthand for `Element.addEventListener`.
 
