@@ -6,15 +6,15 @@ Utilities to help web development for Cloudflare hosting.
 
 Helper module to simplify development for Cloudflare Workers, and for Cloudflare Pages Functions in "Advanced Mode", which is nothing else than a Worker (https://developers.cloudflare.com/pages/platform/functions/advanced-mode/).
 
+## SimpleRouter
+
+A class to easily implement a router for your cloud functions endpoints.
+
 It is a simple but powerful class, supporting, CORS, _express-like_ dynamic params for your URLs, and any other ways to properly handle requests with native JS objects only like `Request`, `URL`, and `Map`.
 
 The whole source code is just around 170 TypeScript lines, including all the `interface` and `type` declarations, with no dependencies except some `@cloudflare/workers-types`.
 
 Enjoy the power of a lightweight, concise, objective, clean, and intuitive routing API for your Cloudflare Workers!
-
-## SimpleRouter
-
-A class to easily implement a router for your cloud functions endpoints.
 
 ```ts
 import { SimpleRouter } from '@jsweb/utils/cloudflare/workers'
