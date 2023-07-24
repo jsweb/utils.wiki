@@ -10,7 +10,7 @@ Helper module to simplify development for Cloudflare Workers, and for Cloudflare
 
 A class to easily implement a router for your cloud functions endpoints.
 
-It is a simple but powerful class, supporting, CORS, _express-like_ dynamic params for your URLs, and any other ways to properly handle requests with native JS objects only like `Request`, `URL`, and `Map`.
+It is a simple but powerful class, supporting CORS, _express-like_ dynamic params for your URLs, and any other ways to properly handle requests with native JS objects only like `Request`, `URL`, and `Map`.
 
 The whole source code is just around 170 TypeScript lines, including all the `interface` and `type` declarations, with no dependencies except some `@cloudflare/workers-types`.
 
