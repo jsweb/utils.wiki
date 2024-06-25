@@ -19,7 +19,7 @@ const app = 'My secure app'
 // this will be listed as a reference in the user's authenticator app
 const user = 'username'
 
-const { qrcode, secret } = await generateSecretKey(app, user)
+const { qrcode, secret } = generateSecretKey(app, user)
 
 console.log('secret', secret) // NB2W45DFOIZA
 
